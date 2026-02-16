@@ -1,0 +1,95 @@
+h1 {
+  font-size: xx-large;
+  font-style: italic;
+  font-weight: 300;
+  background-color: rgb(255, 175, 223);
+  display: block;
+  text-align: center;
+  padding: 30px;
+  color: rgb(106, 0, 0);
+  margin-bottom: 0%;
+}
+h4 {
+  background-color: rgb(255, 194, 231);
+  display: block;
+  margin-top: 0%;
+  color: rgb(106, 0, 0);
+  padding: 10px;
+  text-align: center;
+  text-transform: inherit;
+  font-weight: 200;
+}
+nav {
+  background-color: rgb(255, 194, 231);
+  position: sticky;
+  color: rgb(106, 0, 0);
+  top: 0%;
+  margin-left: 300px;
+  margin-right: 300px;
+}
+a {
+  text-decoration: none;
+  color: rgb(106, 0, 0);
+}
+ol {
+  list-style: none;
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  font-size: large;
+  padding: 30px;
+}
+a:hover {
+  color: rgb(255, 255, 255);
+  transition: 0.2s;
+}
+h3 {
+  text-align: center;
+  color: rgb(106, 0, 0);
+}
+P {
+  font-size: large;
+  text-align: center;
+  margin-right: 200px;
+  margin-left: 200px;
+}
+table {
+  text-align: center;
+  margin-left: 550px;
+}
+.six {
+  background-color: rgb(255, 194, 231);
+  color: rgb(106, 0, 0);
+}
+h2 {
+  text-align: center;
+}
+td {
+  padding: 30px;
+  padding-left: 100px;
+  padding-right: 30px;
+  color: rgb(0, 0, 0);
+}
+tr {
+  background-color: rgb(180, 248, 248);
+}
+.eight {
+  margin-right: 200px;
+  margin-left: 250px;
+}
+button {
+  color: black;
+  margin-left: 730px;
+  font-size: x-large;
+}
+button:hover {
+  background-color: rgb(180, 248, 248);
+  color: rgb(106, 0, 0);
+}
+.one {
+  font-size: large;
+  background-color: rgb(245, 153, 208);
+  margin-top: 30px;
+  margin-left: 500px;
+  margin-right: 500px;
+}
